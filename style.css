@@ -1,0 +1,344 @@
+/* --- ESTILO GENERAL --- */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.Formularioarr {
+  background-color: #fff;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Formularioarr:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+}
+
+/* --- ENCABEZADO --- */
+header h1 {
+  color: #000;
+  letter-spacing: 1px;
+  font-size: 28px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #0078ff;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background-color: #111;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #00aaff;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-links li {
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s;
+  position: relative;
+}
+
+.navbar .nav-links li:hover {
+  color: #00aaff;
+  transform: translateY(-2px);
+}
+
+.navbar .nav-links li::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #00aaff;
+  transition: width 0.3s;
+}
+
+.navbar .nav-links li:hover::after {
+  width: 100%;
+}
+
+/* --- IMAGEN --- */
+img {
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* --- FORMULARIO --- */
+form {
+  margin-top: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #0078ff;
+  box-shadow: 0 0 5px rgba(0,120,255,0.5);
+}
+
+button {
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #005fcc;
+  transform: scale(1.05);
+}
+
+/* --- LISTA DE TAREAS --- */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul li {
+  background: #fafafa;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  width: 80%;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  transition: background 0.3s, transform 0.3s;
+}
+
+ul li:hover {
+  background: #e8f1ff;
+  transform: translateX(5px);
+}
+
+/* --- FOOTER --- */
+footer {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+}
+
+.btn-editar {
+  background-color: #f9a825;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #d98c00;
+  transform: scale(1.05);
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  border-radius: 0 0 15px 15px;
+}
+
+header img {
+  margin-top: 10px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+  background-color: #e3f2fd;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: bold;
+  margin-right: 15px;
+  font-size: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+}
+
+.nav-links li {
+  background: #90caf9;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nav-links li:hover {
+  background: #64b5f6;
+  color: white;
+}
+
+.contenido {
+  width: 80%;
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+form {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#lista li {
+  background: #f1f8e9;
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#lista button {
+  background-color: #ff7043;
+}
+
+#lista button:hover {
+  background-color: #e64a19;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  background-color: #4a90e2;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+footer {
+  background-color: #e3f2fd;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #90caf9;
+  margin-top: 30px;
+  border-radius: 15px 15px 0 0;
+}
+
+footer p {
+  font-size: 14px;
+  color: #333;
+}
+
